@@ -1,5 +1,3 @@
-# WordLanguage Documentation
-
 ## Introduction
 WordLanguage is a programming language built to use the least amount of symbols possible. It is designed to be easy to read and write. The goal is to create a language that is easy to learn and use, while still being powerful enough to create complex programs.
 
