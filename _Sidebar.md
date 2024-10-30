@@ -2,6 +2,9 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+    -[Installation](Getting-Started#installation)
+    -[Usage](Getting-Started#usage)
+    -[Creating your first program](Getting-Started#creating-your-first-program)
 - [WordLanguage Documentation](1.-WordLanguage-Documentation)
     - [Introduction](1.-WordLanguage-Documentation#introduction)
     - [Syntax](1.-WordLanguage-Documentation#syntax)
