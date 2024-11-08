@@ -29,4 +29,4 @@ You should see the output `Hello, World!` printed to the console.
 Now you're ready to start writing your own WordLanguage programs!
 
 ---
-[Documentation](1.-WordLanguage-Documentation)
+[Documentation](/OJddJO/WordLanguage/wiki/1.-WordLanguage-Documentation)
